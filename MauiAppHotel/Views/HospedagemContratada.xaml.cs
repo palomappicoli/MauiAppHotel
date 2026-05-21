@@ -4,6 +4,6 @@ public partial class HospedagemContratada : ContentPage
 {
 	public HospedagemContratada()
 	{
-		InitializeComponent();
+        InitializeComponent();
 	}
 }
