@@ -26,7 +26,7 @@
             </HorizontalStackLayout>
         </Frame>
 
-        <Frame Margin"10">
+        <Frame Margin="10">
             <Grid ColumnDefinitions="*, *, *"
                   RowDefinitions="Auto, Auto">
                 <Label Grid.Row="0" Grid.Column="0" Text="Check-in: " />
@@ -44,16 +44,23 @@
 
         <Frame Margin="10">
             <HorizontalStackLayout>
-                <Label Text="Preço Total: " />
-                <Label Text="R$ 1.200,00" TextColor="Gold" />
+                <Label Text="Preço Total:" />
+                <Label Text="R$ 1.200,00"
+                       TextColor="Gold"
+                       FontAttributes="Bold"/>
             </HorizontalStackLayout>
         </Frame>
-        
+
+        <!-- Botão -->
         <Button Text="Confirmar Reserva"
                 BackgroundColor="Gold"
                 TextColor="#121212"
                 FontAttributes="Bold"
                 FontSize="20"
-                HorizontalOptions="Center" />
+                HeightRequest="55"
+                CornerRadius="12"
+                HorizontalOptions="Fill"
+                Clicked="Button_Clicked"/>
+
     </VerticalStackLayout>
 </ContentPage>
