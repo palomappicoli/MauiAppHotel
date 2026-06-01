@@ -42,14 +42,14 @@
             </Grid>
         </Frame>
 
-        <Frame Margin="10">
+        <Border Margin="10">
             <HorizontalStackLayout>
                 <Label Text="Preço Total:" />
                 <Label Text="R$ 1.200,00"
                        TextColor="Gold"
                        FontAttributes="Bold"/>
             </HorizontalStackLayout>
-        </Frame>
+        </Border>
 
         <!-- Botão -->
         <Button Text="Confirmar Reserva"

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.SobrePage"
+             Title="Sobre">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Sobre o Desenvolvimento do Aplicativo"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Aplicativo desenvolvido para agenda de atividade"
+                   FontSize="16"/>
+
+            <Frame BorderColor="LightGray">
+                <VerticalStackLayout>
+                    <Label Text="Desenvolvedora:"
+                           FontAttributes="Bold"/>
+                    <Label Text="Paloma Picoli"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BorderColor="LightGray">
+                <VerticalStackLayout>
+                    <Label Text="Ano de Desenvolvimento:"
+                           FontAttributes="Bold"/>
+                    <Label Text="2026"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BorderColor="LightGray">
+                <VerticalStackLayout>
+                    <Label Text="Versão:"
+                           FontAttributes="Bold"/>
+                    <Label Text="1.0.0"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

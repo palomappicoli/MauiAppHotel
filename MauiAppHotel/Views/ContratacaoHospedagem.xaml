@@ -58,7 +58,7 @@
 
                         <Label Text="Escolha sua Suíte"
                                TextTransform="Uppercase"
-                               FontSize="Subtitle"
+                               FontSize="18"
                                TextColor="Gold"/>
 
                         <Picker x:Name="pck_quarto"
@@ -73,7 +73,7 @@
 
                         <Label Text="Período da Estadia"
                                TextTransform="Uppercase"
-                               FontSize="Subtitle"
+                               FontSize="18"
                                TextColor="gold"/>
 
                         <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
